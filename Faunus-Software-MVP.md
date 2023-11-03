@@ -5,7 +5,7 @@ Maintaining a houseplant is one of the daily routines in today's world. Accordin
 
 
 # Definitions and Terms
-_**Plant maintenance:**_ any activity that improves the quality of plant, like plant and `...`, life. As:
+_**Plant maintenance:**_ any activity that improves the quality of plant, like flower and `...`, life. As:
 * Watering
 * Greed
 * Lighting
