@@ -30,10 +30,10 @@ In the POC Phase, since the focus is on solving users' problems in the field of 
 * The watering program is the default.
 
 ## Functional Requirements:
-* As the _**plant irrigator**_, I want to be reminded of the watering time so that I don't need to remember or write down the watering time to water the plant.
-* As the _**plant irrigator**_, I want to know how much water a plant needs so that I don't need to search or maintain the amount of water needed by each plant.
-* As the _**plant irrigator**_, I want to see the name and image of the plant to ensure that the plant information matches the plant itself.
-* As the _**plant irrigator**_, I want to be reminded again not to forget the watering time until I have recorded the watering action.
+* As a _**plant irrigator**_, I want to be reminded of the watering time so that I don't need to remember or write down the watering time to water the plant.
+* As a _**plant irrigator**_, I want to know how much water a plant needs so that I don't need to search or maintain the amount of water needed by each plant.
+* As a _**plant irrigator**_, I want to see the name and image of the plant to ensure that the plant information matches the plant itself.
+* As a _**plant irrigator**_, I want to be reminded again not to forget the watering time until I have recorded the watering action.
 * As a _**plant irrigator**_, I want to record the irrigation action so that there is no disruption in the irrigation order.
 
 ## Non Functional Requirements:
