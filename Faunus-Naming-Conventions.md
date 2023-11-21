@@ -12,7 +12,7 @@
 1. ## Extensions
 Use .jsx extension for React components. eslint:
 
-2. ##Reference Naming
+2. ## Reference Naming
 Use PascalCase for React components and camelCase for their instances. eslint:
 example:
 
