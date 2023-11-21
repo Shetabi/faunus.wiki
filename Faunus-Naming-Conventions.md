@@ -10,10 +10,10 @@
 
 
 1. ## Extensions
-Use .jsx extension for React components. eslint:
+Use .jsx extension for React components. eslint: [react/jsx-filename-extension](https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/jsx-filename-extension.md)
 
 2. ## Reference Naming
-Use PascalCase for React components and camelCase for their instances. eslint:
+Use PascalCase for React components and camelCase for their instances. eslint:https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/jsx-pascal-case.md
 example:
 
 `import ReservationCard from './ReservationCard';`
