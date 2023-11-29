@@ -10,7 +10,7 @@ _**Plant maintenance:**_ any activity that improves the quality of plant, like f
 * Greed (Month Range)
 * Lighting (Sun, Shade, Part Sun)
 * Determining the maintenance environment (inside or outside)
-* Determining the climate of the maintenance area (Humid (Dry, Wet, Semiwet) weather - (Cold, Warm, Semi Warm )
+* Determining the climate of the maintenance area (Humid (Dry, Wet, Semiwet) weather - (Cold, Warm, Semi Cold, Semi Warm )
 * Planning and settings of environment, climate and Fertilizing. (Fertilizing: Low, Medium, High Dose)
 * Etc`...`
 
