@@ -6,12 +6,12 @@ Maintaining a houseplant is one of the daily routines in today's world. Accordin
 
 # Definitions and Terms
 _**Plant maintenance:**_ any activity that improves the quality of plant, like flower and `...`, life. As:
-* Watering
-* Greed
-* Lighting
+* Watering (litter)
+* Greed (Month Range)
+* Lighting (Sun, Shade, Part Sun)
 * Determining the maintenance environment (inside or outside)
-* Determining the climate of the maintenance area (Humid weather - Cold and Dry)
-* Planning and settings of environment, climate and nutrition.
+* Determining the climate of the maintenance area (Humid (Dry, Wet, Semiwet) weather - (Cold, Warm, Semi Warm )
+* Planning and settings of environment, climate and Fertilizing. (Fertilizing: Low, Medium, High Dose)
 * Etc`...`
 
 # Project Scope
